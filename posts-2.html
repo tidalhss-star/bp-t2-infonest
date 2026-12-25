@@ -353,6 +353,13 @@
  }
  }
  </style>
+  <style data-post-index-reader-style="true">
+div[data-post-index-navigation="true"] { display:block !important; visibility:visible !important; position:fixed; right:16px; bottom:16px; z-index:1001; max-width:calc(100% - 32px); padding:0; text-align:right; }
+div[data-post-index-navigation="true"] a { display:inline-flex !important; visibility:visible !important; align-items:center; padding:8px 14px; border:1px solid currentColor; border-radius:6px; background:Canvas; color:CanvasText; text-decoration:none; }
+nav.pager, nav.post-pager, nav[data-site-documents="true"] { display:flex !important; visibility:visible !important; flex-wrap:wrap; gap:12px; padding:16px 0; }
+nav.pager a, nav.post-pager a, nav[data-site-documents="true"] a { display:inline-flex !important; visibility:visible !important; align-items:center; padding:6px 10px; color:inherit; }
+:where(main, article, .content) :where(img), :where(body) > :where(img) { max-width:100%; height:auto; }
+</style>
   <meta property="og:title" content="글 목록 (2/2) · 유흥 예산 가이드">
   <meta property="og:description" content="유흥 예산 가이드에 올라온 글 목록입니다.">
   <meta property="og:url" content="https://infonest.online/posts-2.html">
@@ -386,13 +393,18 @@
     <main>
       <h1>글 목록</h1>
       <p>전체 33개 · 2/2 페이지</p>
+      <nav data-site-documents="true" aria-label="사이트 문서" style="display:flex;flex-wrap:wrap;gap:12px;padding:16px 0"><a href="about.html">유흥 예산 가이드 소개</a><a href="blog-1.html">서울 유흥 예산 가이드</a><a href="blog-2.html">비교</a><a href="blog-3.html">트렌드</a></nav>
       <ul class="post-list">
+      <li class="post-item">
+        <a class="post-item__link" href="posts/myth-002-1gidfel.html">2억 권리금 받고 나간 룸살롱, 솔직히 남긴 돈이 얼마인지 아세요?</a>
+        <p class="post-item__summary">2023년 초, 강남역에서 세 블록 떨어진 골목의 한 룸살롱이 정리됐다. 업주는 권리금 2억을 챙기고 명함을 접었다. 주변에선 &quot;opcion 잘 했다&quot;고들 했는데, 그 실거래 내역서를 뒤적이다 보니</p>
+      </li>
       <li class="post-item">
         <a class="post-item__link" href="posts/myth-002-iansdm.html">권리금 2억 남기고 나간 룸살롱, 손에 쥔 건 1,800만원뿐이었다</a>
         <p class="post-item__summary">지난달 중개한 건물, 지하 1층 룸 8개짜리 단란주점. 세입자가 권리금 2억에 양도 조건을 걸었는데, 인수자는 그 금액의 10%도 안 되는 실투자본으로 들어왔다. 나는 그 실거래 내역서를 보면서 유</p>
       </li>
       <li class="post-item">
-        <a class="post-item__link" href="posts/myth-003-uoou79.html">홍대에서 가게 접고 알게 된, &amp;#39;유흥 예산 가이드&amp;#39;엔 절대 안 나오는 잔혹한 월세 마법</a>
+        <a class="post-item__link" href="posts/myth-003-uoou79.html">홍대에서 가게 접고 알게 된, '유흥 예산 가이드'엔 절대 안 나오는 잔혹한 월세 마법</a>
         <p class="post-item__summary">월세 800에 권리금 1억 2천 찍고 들어간 그 가게, 정확히 2023년 2월 14일 발렌타인데이 당일 일 매출 1,100만 원 찍었습니다. 대박이었어요. 근데 그날 새벽 1시, 주방 정리하다 문득</p>
       </li>
       <li class="post-item">
@@ -420,12 +432,8 @@
         <p class="post-item__summary">홍대에서 &quot;이 집은 몇 달 못 가겠다&quot;고 생각한 적 있어? 나는 있다. 근데 그걸로 끝나는 게 아니라 메뉴 원가까지 따져버리는 버릇이 생겼거든. 좀 이상한 건 줄 아는데, 일단 글 한번 읽어봐.</p>
       </li>
       <li class="post-item">
-        <a class="post-item__link" href="posts/qa-001-453pxf.html">룸바 주류 원가율과 고정비에 따른 메뉴별 마진 구조</a>
-        <p class="post-item__summary">2023년 12월 말이었다. 테이블 세팅 끝나고 나서 서빙 끝난 빈 접시 세어보는 버릇이 생긴 거다. 내가 자주 가는 룸바 기준으로, 한 타임에 들어가는 술값이랑 안주값이랑 대관료 따져보면 뭔가 이</p>
-      </li>
-      <li class="post-item">
-        <a class="post-item__link" href="posts/qa-002-u4zbe3.html">홍대서 가게 접은 사장님들 몰래 모인 단톡방에서 터진 진짜 이유</a>
-        <p class="post-item__summary">권리금 2억을 받고 홍대 메인 거리에서 나왔다는 한 사장님의 실거래 내역서를 우연히 보게 됐어요. 2023년 3월에 폐업 신고한 이 가게, 월 매출이 4,500만원이었는데도 접었더라고요. 네? 매출</p>
+        <a class="post-item__link" href="posts/qa-002-u4zbe3.html">홍대 가게가 매출이 있어도 접는 이유 — 권리금·고정비 구조</a>
+        <p class="post-item__summary">월세와 관리비, 인건비 같은 고정비가 매출의 상당 부분을 먼저 가져가면 남는 마진이 얇아지기 때문입니다. 여기에 돌려받기 어려운 권리금까지 얹으면 상권이 바뀔 때 버티기 어렵습니다. 계약 전에 고정</p>
       </li>
       <li class="post-item">
         <a class="post-item__link" href="posts/qa-003-xke0ni.html">월 3000만원이면 잘 되는 거일까</a>
